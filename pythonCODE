@@ -1,0 +1,18 @@
+import random
+normalAnswer = "АСЬ? ПОГРОМЧЕ, ВНУЧОК!"
+byeCount = 0
+
+while (True):
+    randint = random.randint(1930, 1950)
+    capsAnswer = f"НЕТ, НИ РАЗУ С {randint} ГОДА!"
+    ourAnswer = input("Скажите что нибудь бабуле: ")
+
+    if (ourAnswer.isupper()): 
+        if (ourAnswer == "ПОКА"):
+            byeCount += 1
+            if (byeCount >= 3):
+                print("ДО СВИДАНИЯ, МИЛЫЙ!")  
+                break
+        print(capsAnswer)
+    else:
+        print(normalAnswer)
